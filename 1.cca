@@ -1,0 +1,16 @@
+<header ver=1.0 doc_type=0/>
+<prop><Property>
+ <IsTemplate Value="0" />
+ <NodePassport Name="12" >
+  <TypeOfNode Value="1" />
+  <DimensionX Value="4" />
+  <DimensionY Value="4" />
+  <LastIdPort Value="0" />
+ </NodePassport>
+</Property>
+</prop><body><MACRO name="12" >
+ <MacrosBody>
+  <CCM DimensionX="4" DimensionY="4" />
+ </MacrosBody>
+</MACRO>
+</body>

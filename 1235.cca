@@ -1,0 +1,19 @@
+<header ver=1.0 doc_type=4/>
+<prop><Property/>
+</prop><body><DEBUGSESSION Source="C:/Users/Sofia.Shumikhina/Desktop/mtl/MTlab/1.cca" >
+ <Breakpoints>
+  <Breakpoint Pin="4" X="0" Y="0" Dir="1" />
+  <Breakpoint Pin="4" X="0" Y="1" Dir="0" />
+ </Breakpoints>
+ <Variables>
+  <Variable WriteSource="1" FileType="0" File="" Name="x" Write="1" >
+   <Type ViewClass="BasicViewType" Phase="0" WordLength="8" OutType="5" StartBit="1" Channels="1" />
+   <Connection BPPin="4" BPX="0" BPY="0" BPDir="1" Channel="0" />
+  </Variable>
+  <Variable WriteSource="1" FileType="0" File="" Name="f" Write="0" >
+   <Type ViewClass="BasicViewType" Phase="13" WordLength="8" OutType="5" StartBit="1" Channels="1" />
+   <Connection BPPin="4" BPX="0" BPY="1" BPDir="0" Channel="0" />
+  </Variable>
+ </Variables>
+</DEBUGSESSION>
+</body>
