@@ -1,0 +1,81 @@
+DEFINE PTR 20
+DEFINE BANDS 21
+DEFINE PATTERN 22
+DEFINE CELLS 25
+DEFINE LINES 26
+DEFINE WORDS 27
+
+A = 16384
+D = A
+A = PTR
+*A = D
+
+A = 8
+D = A
+A = BANDS
+*A = D
+
+A = PATTERN
+*A = -1
+
+LABEL BAND
+A = 32
+D = A
+A = LINES
+*A = D
+
+LABEL LINE
+A = 8
+D = A
+A = CELLS
+*A = D
+
+LABEL CELL
+A = 4
+D = A
+A = WORDS
+*A = D
+
+LABEL WORD
+A = PATTERN
+D = *A
+A = PTR
+A = *A
+*A = D
+
+A = PTR
+*A = *A + 1
+
+A = WORDS
+*A = *A - 1
+D = *A
+A = WORD
+D ; JGT
+
+A = PATTERN
+*A = ~*A
+
+A = CELLS
+*A = *A - 1
+D = *A
+A = CELL
+D ; JGT
+
+A = LINES
+*A = *A - 1
+D = *A
+A = LINE
+D ; JGT
+
+A = PATTERN
+*A = ~*A
+
+A = BANDS
+*A = *A - 1
+D = *A
+A = BAND
+D ; JGT
+
+LABEL END
+A = END
+JMP
